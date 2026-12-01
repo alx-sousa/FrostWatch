@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/alx-sousa/alx-sousa/c7053aff6499967ef2ccaa7a372e76adc2079974/assets/project-log.gif" alt="Animated project log visual accent" width="180" />
+  <p><b>P1 REV B  /  COMMERCIAL REFRIGERATION MONITOR</b></p>
+  <p><img src="https://img.shields.io/badge/ESP32-C6-16B9D4?style=flat-square&labelColor=08131F" alt="ESP32-C6" /> <img src="https://img.shields.io/badge/4-LAYER_PCB-476B9D?style=flat-square&labelColor=08131F" alt="4-LAYER PCB" /> <img src="https://img.shields.io/badge/PRE-FABRICATION-B34C9A?style=flat-square&labelColor=08131F" alt="PRE-FABRICATION" /></p>
+</div>
+
+---
+
 # P1 Rev B — Smart Retrofit Monitor for Commercial Refrigeration
 
 **Embedded Hardware · 4-Layer PCB · Power Management · Sensing · Connectivity · Product Integration**
